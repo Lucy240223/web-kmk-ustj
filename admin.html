@@ -1,0 +1,1349 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Admin KMK USTJ</title>
+
+  <!-- Bootstrap -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <!-- Font Awesome -->
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" rel="stylesheet">
+
+  <!-- Google Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700;900&family=Lato:wght@300;400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+   
+</head>
+
+<body>
+
+<!-- =========================
+     SIDEBAR
+========================= -->
+
+<div class="sidebar-overlay" id="sidebarOverlay"></div>
+
+<aside class="sidebar" id="sidebar">
+
+  <div class="sidebar-logo">
+    <!-- Ganti dengan logo kmk.png -->
+    <img src="../images/kmk.png" alt="Logo kmk-ustj">
+    <div>
+      <div class="logo-text">KMK<span>.USTJ</span></div>
+      <div class="admin-label">Administrator</div>
+    </div>
+  </div>
+
+  <div class="sidebar-menu">
+
+    <div class="menu-title">Menu Utama</div>
+
+    <a href="#" class="active">
+      <i class="fa-solid fa-gauge-high"></i>
+      Dashboard
+    </a>
+
+    <a href="#pengurus">
+      <i class="fa-solid fa-users"></i>
+      Pengurus
+    </a>
+
+    <a href="#proker">
+      <i class="fa-solid fa-list-check"></i>
+      Program Kerja
+    </a>
+
+    <a href="#galeri">
+      <i class="fa-solid fa-images"></i>
+      Galeri
+    </a>
+
+    <a href="#visi">
+      <i class="fa-solid fa-cross"></i>
+      Visi & Misi
+    </a>
+
+    <a href="#kontak">
+      <i class="fa-solid fa-address-book"></i>
+      Kontak
+    </a>
+
+    <div class="menu-title mt-4">Komunikasi</div>
+
+    <a href="#pesan">
+      <i class="fa-solid fa-envelope"></i>
+      Pesan Masuk
+      <span class="badge bg-danger ms-auto">3</span>
+    </a>
+
+    <div class="menu-title mt-4">Pengaturan</div>
+
+    <a href="#website">
+      <i class="fa-solid fa-globe"></i>
+      Pengaturan Website
+    </a>
+
+    <a href="#akun">
+      <i class="fa-solid fa-user-gear"></i>
+      Akun Admin
+    </a>
+
+    <a href="#" onclick="logout()">
+      <i class="fa-solid fa-right-from-bracket"></i>
+      Keluar
+    </a>
+
+  </div>
+
+  <div class="sidebar-bottom">
+    <div class="admin-profile">
+      <div class="admin-avatar">
+        <i class="fa-solid fa-user"></i>
+      </div>
+
+      <div>
+        <div class="admin-name">Administrator</div>
+        <div class="admin-role">Admin KMK USTJ</div>
+      </div>
+    </div>
+  </div>
+
+</aside>
+
+
+<!-- =========================
+     MAIN
+========================= -->
+
+<main class="main">
+
+  <!-- TOPBAR -->
+
+  <header class="topbar">
+
+    <div class="topbar-left">
+
+      <button class="toggle-sidebar" id="toggleSidebar">
+        <i class="fa-solid fa-bars"></i>
+      </button>
+
+      <div>
+        <h1 class="page-title">Dashboard</h1>
+        <div class="page-subtitle">
+          Panel Administrasi KMK USTJ
+        </div>
+      </div>
+
+    </div>
+
+    <div class="topbar-right">
+
+      <a href="index.html" target="_blank" class="view-site">
+        <i class="fa-solid fa-arrow-up-right-from-square me-1"></i>
+        Lihat Website
+      </a>
+
+      <div class="notification">
+        <i class="fa-regular fa-bell"></i>
+        <span class="badge rounded-pill bg-danger">3</span>
+      </div>
+
+    </div>
+
+  </header>
+
+
+  <!-- CONTENT -->
+
+  <div class="content">
+
+    <!-- WELCOME -->
+
+    <div class="welcome">
+
+      <h2>Selamat Datang, Administrator 👋</h2>
+
+      <p>
+        Kelola informasi dan konten website
+        Keluarga Mahasiswa Katolik USTJ dari satu tempat.
+      </p>
+
+      <div class="date">
+        <i class="fa-regular fa-calendar me-1"></i>
+        Kamis, 20 Agustus 2026
+      </div>
+
+    </div>
+
+
+    <!-- STATISTICS -->
+
+    <div class="row g-4">
+
+      <div class="col-6 col-xl-3">
+
+        <div class="stat-card">
+
+          <div class="stat-icon stat-blue">
+            <i class="fa-solid fa-users"></i>
+          </div>
+
+          <div class="stat-number">200+</div>
+          <div class="stat-title">Anggota Aktif</div>
+
+          <div class="stat-change up">
+            <i class="fa-solid fa-arrow-up"></i>
+            Data anggota
+          </div>
+
+        </div>
+
+      </div>
+
+
+      <div class="col-6 col-xl-3">
+
+        <div class="stat-card">
+
+          <div class="stat-icon stat-gold">
+            <i class="fa-solid fa-list-check"></i>
+          </div>
+
+          <div class="stat-number">15+</div>
+          <div class="stat-title">Program Kerja</div>
+
+          <div class="stat-change up">
+            <i class="fa-solid fa-arrow-up"></i>
+            Program aktif
+          </div>
+
+        </div>
+
+      </div>
+
+
+      <div class="col-6 col-xl-3">
+
+        <div class="stat-card">
+
+          <div class="stat-icon stat-green">
+            <i class="fa-solid fa-images"></i>
+          </div>
+
+          <div class="stat-number">24</div>
+          <div class="stat-title">Foto Galeri</div>
+
+          <div class="stat-change up">
+            <i class="fa-solid fa-arrow-up"></i>
+            Dokumentasi kegiatan
+          </div>
+
+        </div>
+
+      </div>
+
+
+      <div class="col-6 col-xl-3">
+
+        <div class="stat-card">
+
+          <div class="stat-icon stat-purple">
+            <i class="fa-solid fa-envelope"></i>
+          </div>
+
+          <div class="stat-number">3</div>
+          <div class="stat-title">Pesan Baru</div>
+
+          <div class="stat-change up">
+            <i class="fa-solid fa-circle"></i>
+            Belum dibaca
+          </div>
+
+        </div>
+
+      </div>
+
+    </div>
+
+
+    <!-- QUICK MENU -->
+
+    <div class="dashboard-card">
+
+      <div class="card-header-custom">
+
+        <div>
+          <h5>Akses Cepat</h5>
+          <small>Kelola konten website KMK USTJ</small>
+        </div>
+
+      </div>
+
+      <div class="quick-card">
+
+        <div class="row g-3">
+
+          <div class="col-md-6 col-xl-3">
+
+            <a href="#pengurus" class="quick-item">
+
+              <div class="quick-icon">
+                <i class="fa-solid fa-user-plus"></i>
+              </div>
+
+              <div>
+                <strong>Tambah Pengurus</strong>
+                <small>Kelola struktur organisasi</small>
+              </div>
+
+            </a>
+
+          </div>
+
+
+          <div class="col-md-6 col-xl-3">
+
+            <a href="#proker" class="quick-item">
+
+              <div class="quick-icon">
+                <i class="fa-solid fa-plus"></i>
+              </div>
+
+              <div>
+                <strong>Program Kerja</strong>
+                <small>Tambah kegiatan baru</small>
+              </div>
+
+            </a>
+
+          </div>
+
+
+          <div class="col-md-6 col-xl-3">
+
+            <a href="#galeri" class="quick-item">
+
+              <div class="quick-icon">
+                <i class="fa-solid fa-cloud-arrow-up"></i>
+              </div>
+
+              <div>
+                <strong>Upload Galeri</strong>
+                <small>Tambah dokumentasi</small>
+              </div>
+
+            </a>
+
+          </div>
+
+
+          <div class="col-md-6 col-xl-3">
+
+            <a href="#pesan" class="quick-item">
+
+              <div class="quick-icon">
+                <i class="fa-solid fa-envelope-open-text"></i>
+              </div>
+
+              <div>
+                <strong>Lihat Pesan</strong>
+                <small>3 pesan baru</small>
+              </div>
+
+            </a>
+
+          </div>
+
+        </div>
+
+      </div>
+
+    </div>
+
+
+    <!-- PENGURUS -->
+
+    <div class="dashboard-card" id="pengurus">
+
+      <div class="card-header-custom">
+
+        <div>
+          <h5>Data Pengurus</h5>
+          <small>Struktur Pengurus KMK USTJ</small>
+        </div>
+
+        <button
+          class="btn-primary-custom"
+          data-bs-toggle="modal"
+          data-bs-target="#pengurusModal"
+          onclick="openAddPengurus()">
+
+          <i class="fa-solid fa-plus me-1"></i>
+          Tambah Pengurus
+
+        </button>
+
+      </div>
+
+
+      <div class="table-responsive">
+
+        <table class="table">
+
+          <thead>
+
+            <tr>
+              <th>No</th>
+              <th>Pengurus</th>
+              <th>Jabatan</th>
+              <th>Bidang</th>
+              <th>Status</th>
+              <th class="text-end">Aksi</th>
+            </tr>
+
+          </thead>
+
+          <tbody id="pengurusTable">
+
+            <tr>
+
+              <td>1</td>
+
+              <td>
+                <div class="d-flex align-items-center gap-2">
+
+                  <div class="avatar-table">
+                    <i class="fa-solid fa-user"></i>
+                  </div>
+
+                  <div>
+                    <div class="person-name">
+                      Ketua Umum
+                    </div>
+
+                    <div class="person-role">
+                      KMK USTJ
+                    </div>
+                  </div>
+
+                </div>
+              </td>
+
+              <td>Ketua Umum</td>
+              <td>Pengurus Inti</td>
+
+              <td>
+                <span class="badge-status status-active">
+                  Aktif
+                </span>
+              </td>
+
+              <td class="text-end">
+
+                <button
+                  class="action-btn"
+                  onclick="editData('Ketua Umum')">
+                  <i class="fa-solid fa-pen"></i>
+                </button>
+
+                <button
+                  class="action-btn action-delete"
+                  onclick="deleteData('Ketua Umum')">
+                  <i class="fa-solid fa-trash"></i>
+                </button>
+
+              </td>
+
+            </tr>
+
+
+            <tr>
+
+              <td>2</td>
+
+              <td>
+                <div class="d-flex align-items-center gap-2">
+
+                  <div class="avatar-table">
+                    <i class="fa-solid fa-user"></i>
+                  </div>
+
+                  <div>
+                    <div class="person-name">
+                      Wakil Ketua
+                    </div>
+
+                    <div class="person-role">
+                      KMK USTJ
+                    </div>
+                  </div>
+
+                </div>
+              </td>
+
+              <td>Wakil Ketua</td>
+              <td>Pengurus Inti</td>
+
+              <td>
+                <span class="badge-status status-active">
+                  Aktif
+                </span>
+              </td>
+
+              <td class="text-end">
+
+                <button
+                  class="action-btn"
+                  onclick="editData('Wakil Ketua')">
+                  <i class="fa-solid fa-pen"></i>
+                </button>
+
+                <button
+                  class="action-btn action-delete"
+                  onclick="deleteData('Wakil Ketua')">
+                  <i class="fa-solid fa-trash"></i>
+                </button>
+
+              </td>
+
+            </tr>
+
+
+            <tr>
+
+              <td>3</td>
+
+              <td>
+                <div class="d-flex align-items-center gap-2">
+
+                  <div class="avatar-table">
+                    <i class="fa-solid fa-file-pen"></i>
+                  </div>
+
+                  <div>
+                    <div class="person-name">
+                      Sekretaris
+                    </div>
+
+                    <div class="person-role">
+                      KMK USTJ
+                    </div>
+                  </div>
+
+                </div>
+              </td>
+
+              <td>Sekretaris</td>
+              <td>Administrasi</td>
+
+              <td>
+                <span class="badge-status status-active">
+                  Aktif
+                </span>
+              </td>
+
+              <td class="text-end">
+
+                <button
+                  class="action-btn"
+                  onclick="editData('Sekretaris')">
+                  <i class="fa-solid fa-pen"></i>
+                </button>
+
+                <button
+                  class="action-btn action-delete"
+                  onclick="deleteData('Sekretaris')">
+                  <i class="fa-solid fa-trash"></i>
+                </button>
+
+              </td>
+
+            </tr>
+
+
+            <tr>
+
+              <td>4</td>
+
+              <td>
+                <div class="d-flex align-items-center gap-2">
+
+                  <div class="avatar-table">
+                    <i class="fa-solid fa-wallet"></i>
+                  </div>
+
+                  <div>
+                    <div class="person-name">
+                      Bendahara
+                    </div>
+
+                    <div class="person-role">
+                      KMK USTJ
+                    </div>
+                  </div>
+
+                </div>
+              </td>
+
+              <td>Bendahara</td>
+              <td>Keuangan</td>
+
+              <td>
+                <span class="badge-status status-active">
+                  Aktif
+                </span>
+              </td>
+
+              <td class="text-end">
+
+                <button
+                  class="action-btn"
+                  onclick="editData('Bendahara')">
+                  <i class="fa-solid fa-pen"></i>
+                </button>
+
+                <button
+                  class="action-btn action-delete"
+                  onclick="deleteData('Bendahara')">
+                  <i class="fa-solid fa-trash"></i>
+                </button>
+
+              </td>
+
+            </tr>
+
+          </tbody>
+
+        </table>
+
+      </div>
+
+    </div>
+
+
+    <!-- PROGRAM KERJA -->
+
+    <div class="dashboard-card" id="proker">
+
+      <div class="card-header-custom">
+
+        <div>
+          <h5>Program Kerja</h5>
+          <small>Daftar kegiatan KMK USTJ</small>
+        </div>
+
+        <button
+          class="btn-primary-custom"
+          data-bs-toggle="modal"
+          data-bs-target="#prokerModal">
+
+          <i class="fa-solid fa-plus me-1"></i>
+          Tambah Program
+
+        </button>
+
+      </div>
+
+
+      <div class="table-responsive">
+
+        <table class="table">
+
+          <thead>
+
+            <tr>
+              <th>No</th>
+              <th>Program</th>
+              <th>Kategori</th>
+              <th>Deskripsi</th>
+              <th>Status</th>
+              <th class="text-end">Aksi</th>
+            </tr>
+
+          </thead>
+
+          <tbody>
+
+            <tr>
+
+              <td>1</td>
+
+              <td>
+                <strong>Pendalaman Iman & Kitab Suci</strong>
+              </td>
+
+              <td>
+                <span class="badge bg-primary">
+                  Rohani
+                </span>
+              </td>
+
+              <td>
+                Pendalaman Alkitab dan doa bersama.
+              </td>
+
+              <td>
+                <span class="badge-status status-active">
+                  Aktif
+                </span>
+              </td>
+
+              <td class="text-end">
+
+                <button class="action-btn">
+                  <i class="fa-solid fa-pen"></i>
+                </button>
+
+                <button class="action-btn action-delete">
+                  <i class="fa-solid fa-trash"></i>
+                </button>
+
+              </td>
+
+            </tr>
+
+
+            <tr>
+
+              <td>2</td>
+
+              <td>
+                <strong>Bakti Sosial & Pelayanan</strong>
+              </td>
+
+              <td>
+                <span class="badge bg-success">
+                  Sosial
+                </span>
+              </td>
+
+              <td>
+                Kegiatan pelayanan kepada masyarakat.
+              </td>
+
+              <td>
+                <span class="badge-status status-active">
+                  Aktif
+                </span>
+              </td>
+
+              <td class="text-end">
+
+                <button class="action-btn">
+                  <i class="fa-solid fa-pen"></i>
+                </button>
+
+                <button class="action-btn action-delete">
+                  <i class="fa-solid fa-trash"></i>
+                </button>
+
+              </td>
+
+            </tr>
+
+
+            <tr>
+
+              <td>3</td>
+
+              <td>
+                <strong>Seminar & Diskusi Ilmiah</strong>
+              </td>
+
+              <td>
+                <span class="badge bg-warning text-dark">
+                  Akademik
+                </span>
+              </td>
+
+              <td>
+                Seminar dan diskusi pengembangan wawasan.
+              </td>
+
+              <td>
+                <span class="badge-status status-active">
+                  Aktif
+                </span>
+              </td>
+
+              <td class="text-end">
+
+                <button class="action-btn">
+                  <i class="fa-solid fa-pen"></i>
+                </button>
+
+                <button class="action-btn action-delete">
+                  <i class="fa-solid fa-trash"></i>
+                </button>
+
+              </td>
+
+            </tr>
+
+          </tbody>
+
+        </table>
+
+      </div>
+
+    </div>
+
+
+    <!-- PESAN -->
+
+    <div class="dashboard-card" id="pesan">
+
+      <div class="card-header-custom">
+
+        <div>
+          <h5>Pesan Terbaru</h5>
+          <small>Pesan yang dikirim melalui website</small>
+        </div>
+
+        <button class="btn-primary-custom">
+          Lihat Semua
+        </button>
+
+      </div>
+
+
+      <div class="message-item">
+
+        <div class="message-avatar">
+          <i class="fa-solid fa-user"></i>
+        </div>
+
+        <div>
+
+          <div class="message-name">
+            Maria Yuliana
+          </div>
+
+          <div class="message-text">
+            Halo, saya ingin mengetahui informasi kegiatan KMK...
+          </div>
+
+          <div class="message-time">
+            10 menit yang lalu
+          </div>
+
+        </div>
+
+      </div>
+
+
+      <div class="message-item">
+
+        <div class="message-avatar">
+          <i class="fa-solid fa-user"></i>
+        </div>
+
+        <div>
+
+          <div class="message-name">
+            Yohanes Petrus
+          </div>
+
+          <div class="message-text">
+            Apakah pendaftaran anggota baru masih dibuka?
+          </div>
+
+          <div class="message-time">
+            1 jam yang lalu
+          </div>
+
+        </div>
+
+      </div>
+
+
+      <div class="message-item">
+
+        <div class="message-avatar">
+          <i class="fa-solid fa-user"></i>
+        </div>
+
+        <div>
+
+          <div class="message-name">
+            Anna
+          </div>
+
+          <div class="message-text">
+            Mohon informasi mengenai kegiatan bakti sosial.
+          </div>
+
+          <div class="message-time">
+            3 jam yang lalu
+          </div>
+
+        </div>
+
+      </div>
+
+    </div>
+
+  </div>
+
+</main>
+
+
+<!-- =========================
+     MODAL PENGURUS
+========================= -->
+
+<div class="modal fade" id="pengurusModal" tabindex="-1">
+
+  <div class="modal-dialog modal-lg modal-dialog-centered">
+
+    <div class="modal-content">
+
+      <div class="modal-header">
+
+        <h5 class="modal-title">
+          <i class="fa-solid fa-user-plus me-2 text-primary"></i>
+          Tambah Pengurus
+        </h5>
+
+        <button
+          type="button"
+          class="btn-close"
+          data-bs-dismiss="modal">
+        </button>
+
+      </div>
+
+      <form id="pengurusForm">
+
+        <div class="modal-body">
+
+          <div class="row g-3">
+
+            <div class="col-md-6">
+
+              <label class="form-label">
+                Nama Lengkap
+              </label>
+
+              <input
+                type="text"
+                id="namaPengurus"
+                class="form-control"
+                placeholder="Masukkan nama lengkap"
+                required>
+
+            </div>
+
+
+            <div class="col-md-6">
+
+              <label class="form-label">
+                Jabatan
+              </label>
+
+              <select
+                id="jabatanPengurus"
+                class="form-select">
+
+                <option>Ketua Umum</option>
+                <option>Wakil Ketua</option>
+                <option>Sekretaris</option>
+                <option>Bendahara</option>
+                <option>Koordinator Bidang</option>
+
+              </select>
+
+            </div>
+
+
+            <div class="col-md-6">
+
+              <label class="form-label">
+                Bidang
+              </label>
+
+              <select class="form-select">
+
+                <option>Pengurus Inti</option>
+                <option>Kerohanian</option>
+                <option>Sosial</option>
+                <option>Akademik</option>
+                <option>Humas</option>
+                <option>Budaya</option>
+                <option>Lingkungan</option>
+
+              </select>
+
+            </div>
+
+
+            <div class="col-md-6">
+
+              <label class="form-label">
+                Status
+              </label>
+
+              <select class="form-select">
+
+                <option>Aktif</option>
+                <option>Nonaktif</option>
+
+              </select>
+
+            </div>
+
+
+            <div class="col-12">
+
+              <label class="form-label">
+                Foto Pengurus
+              </label>
+
+              <input
+                type="file"
+                class="form-control"
+                accept="image/*">
+
+              <small class="text-muted">
+                Format JPG, PNG atau WEBP. Maksimal 2 MB.
+              </small>
+
+            </div>
+
+          </div>
+
+        </div>
+
+        <div class="modal-footer">
+
+          <button
+            type="button"
+            class="btn btn-light"
+            data-bs-dismiss="modal">
+            Batal
+          </button>
+
+          <button
+            type="submit"
+            class="btn btn-primary">
+            <i class="fa-solid fa-save me-1"></i>
+            Simpan Data
+          </button>
+
+        </div>
+
+      </form>
+
+    </div>
+
+  </div>
+
+</div>
+
+
+<!-- =========================
+     MODAL PROGRAM
+========================= -->
+
+<div class="modal fade" id="prokerModal" tabindex="-1">
+
+  <div class="modal-dialog modal-lg modal-dialog-centered">
+
+    <div class="modal-content">
+
+      <div class="modal-header">
+
+        <h5 class="modal-title">
+          <i class="fa-solid fa-list-check me-2 text-primary"></i>
+          Tambah Program Kerja
+        </h5>
+
+        <button
+          type="button"
+          class="btn-close"
+          data-bs-dismiss="modal">
+        </button>
+
+      </div>
+
+      <form id="prokerForm">
+
+        <div class="modal-body">
+
+          <div class="mb-3">
+
+            <label class="form-label">
+              Nama Program
+            </label>
+
+            <input
+              type="text"
+              class="form-control"
+              placeholder="Contoh: Retret Mahasiswa"
+              required>
+
+          </div>
+
+
+          <div class="mb-3">
+
+            <label class="form-label">
+              Kategori
+            </label>
+
+            <select class="form-select">
+
+              <option>Rohani</option>
+              <option>Sosial</option>
+              <option>Akademik</option>
+              <option>Budaya</option>
+              <option>Kepemimpinan</option>
+              <option>Lingkungan</option>
+
+            </select>
+
+          </div>
+
+
+          <div class="mb-3">
+
+            <label class="form-label">
+              Deskripsi
+            </label>
+
+            <textarea
+              class="form-control"
+              rows="5"
+              placeholder="Masukkan deskripsi program kerja..."
+              required></textarea>
+
+          </div>
+
+
+          <div class="mb-3">
+
+            <label class="form-label">
+              Status
+            </label>
+
+            <select class="form-select">
+
+              <option>Aktif</option>
+              <option>Draft</option>
+              <option>Selesai</option>
+
+            </select>
+
+          </div>
+
+        </div>
+
+        <div class="modal-footer">
+
+          <button
+            type="button"
+            class="btn btn-light"
+            data-bs-dismiss="modal">
+            Batal
+          </button>
+
+          <button
+            type="submit"
+            class="btn btn-primary">
+
+            <i class="fa-solid fa-save me-1"></i>
+            Simpan Program
+
+          </button>
+
+        </div>
+
+      </form>
+
+    </div>
+
+  </div>
+
+</div>
+
+
+<!-- Bootstrap JS -->
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+
+<script>
+
+  /* =========================
+     SIDEBAR MOBILE
+  ========================= */
+
+  const sidebar = document.getElementById('sidebar');
+  const overlay = document.getElementById('sidebarOverlay');
+  const toggle = document.getElementById('toggleSidebar');
+
+  toggle.addEventListener('click', function() {
+
+    sidebar.classList.toggle('show');
+    overlay.classList.toggle('show');
+
+  });
+
+  overlay.addEventListener('click', function() {
+
+    sidebar.classList.remove('show');
+    overlay.classList.remove('show');
+
+  });
+
+
+  /* =========================
+     SIDEBAR MENU
+  ========================= */
+
+  document.querySelectorAll('.sidebar-menu a').forEach(function(link) {
+
+    link.addEventListener('click', function() {
+
+      if(window.innerWidth <= 991) {
+
+        sidebar.classList.remove('show');
+        overlay.classList.remove('show');
+
+      }
+
+    });
+
+  });
+
+
+  /* =========================
+     PENGURUS
+  ========================= */
+
+  function openAddPengurus() {
+
+    document.querySelector('#pengurusModal .modal-title').innerHTML =
+      '<i class="fa-solid fa-user-plus me-2 text-primary"></i> Tambah Pengurus';
+
+    document.getElementById('pengurusForm').reset();
+
+  }
+
+
+  function editData(nama) {
+
+    document.querySelector('#pengurusModal .modal-title').innerHTML =
+      '<i class="fa-solid fa-user-pen me-2 text-primary"></i> Edit Pengurus';
+
+    document.getElementById('namaPengurus').value = nama;
+
+    const modal = new bootstrap.Modal(
+      document.getElementById('pengurusModal')
+    );
+
+    modal.show();
+
+  }
+
+
+  function deleteData(nama) {
+
+    const confirmDelete = confirm(
+      'Apakah Anda yakin ingin menghapus data "' +
+      nama +
+      '"?'
+    );
+
+    if(confirmDelete) {
+
+      alert(
+        'Data "' +
+        nama +
+        '" berhasil dihapus.'
+      );
+
+    }
+
+  }
+
+
+  /* =========================
+     FORM PENGURUS
+  ========================= */
+
+  document
+    .getElementById('pengurusForm')
+    .addEventListener('submit', function(e) {
+
+      e.preventDefault();
+
+      const nama =
+        document.getElementById('namaPengurus').value;
+
+      alert(
+        'Data pengurus "' +
+        nama +
+        '" berhasil disimpan.'
+      );
+
+      bootstrap.Modal
+        .getInstance(
+          document.getElementById('pengurusModal')
+        )
+        .hide();
+
+    });
+
+
+  /* =========================
+     FORM PROGRAM KERJA
+  ========================= */
+
+  document
+    .getElementById('prokerForm')
+    .addEventListener('submit', function(e) {
+
+      e.preventDefault();
+
+      alert(
+        'Program kerja berhasil disimpan.'
+      );
+
+      bootstrap.Modal
+        .getInstance(
+          document.getElementById('prokerModal')
+        )
+        .hide();
+
+    });
+
+
+  /* =========================
+     LOGOUT
+  ========================= */
+
+  function logout() {
+
+    const keluar = confirm(
+      'Apakah Anda yakin ingin keluar dari halaman admin?'
+    );
+
+    if(keluar) {
+
+      alert('Anda telah keluar dari sistem.');
+
+      // Jika sudah memiliki sistem login:
+      // window.location.href = 'login.html';
+
+    }
+
+  }
+
+</script>
+
+</body>
+</html>
